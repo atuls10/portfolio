@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atul Pandey | B.Sc. IT Student &amp; Frontend Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="#about" class="brand">Atul Pandey</a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <ul id="nav-menu" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about" class="section hero-section">
+      <div class="hero-content">
+        <p class="role-badge">B.Sc. IT Student | Frontend Developer</p>
+        <h1>Hi, I'm Atul Pandey</h1>
+        <p class="intro">
+          I am a B.Sc. IT student interested in frontend development and building responsive web applications.
+          I enjoy learning web technologies and creating practical projects.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#contact" class="btn-secondary">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/profile.jpg" alt="Portrait illustration of Atul Pandey, Frontend Developer">
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Technical Skills</h2>
+      <ul class="grid-cards">
+        <li class="card skill-card">
+          <h3>HTML5</h3>
+          <p>Semantic markup, accessible document structure, and clean page layouts.</p>
+        </li>
+        <li class="card skill-card">
+          <h3>CSS3</h3>
+          <p>Responsive design with Flexbox, CSS Grid, custom properties, and media queries.</p>
+        </li>
+        <li class="card skill-card">
+          <h3>JavaScript</h3>
+          <p>Interactive UI behaviour, DOM manipulation, and client-side logic.</p>
+        </li>
+        <li class="card skill-card">
+          <h3>Bootstrap 5</h3>
+          <p>Mobile-first grid systems, utility classes, and responsive UI components.</p>
+        </li>
+        <li class="card skill-card">
+          <h3>jQuery</h3>
+          <p>Streamlined DOM traversal, event handling, and interactive web features.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="grid-cards">
+        <article class="card project-card">
+          <img src="images/atuls-portfolio.jpg" alt="Screenshot of Atul's Portfolio website">
+          <div class="project-body">
+            <h3>Atul's Portfolio</h3>
+            <p>
+              A responsive personal developer portfolio showcasing my introduction, skills, projects, and contact links.
+            </p>
+            <p class="tech-stack">
+              <strong>Technologies:</strong> HTML5, CSS3, JavaScript.
+            </p>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <img src="images/project-school.jpg" alt="Dashboard interface of the Playgroup School Management System">
+          <div class="project-body">
+            <h3>Playgroup School Management System</h3>
+            <p>
+              A PHP-based project focused on managing playgroup school information and activities.
+            </p>
+            <p class="tech-stack">
+              <strong>Technology:</strong> PHP.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p class="contact-intro">
+        I am open to learning opportunities, internships, and frontend development collaborations.
+      </p>
+      <ul class="contact-links">
+        <li>
+          <a href="atuls.pandey10@gmail.com">Email: atuls.pandey10@gmail.com</a>
+        </li>
+        <li>
+          <a href="https://github.com/atuls10" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/atul-pandey-a4651431b/" target="_blank"
+            rel="noopener noreferrer">LinkedIn</a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/@APCodeLab" target="_blank" rel="noopener noreferrer">YouTube (APCodeLab)</a>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Atul Pandey. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const navMenu = document.querySelector('#nav-menu');
+
+    navToggle.addEventListener('click', () => {
+      const isOpen = navMenu.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+
+</body>
+
+</html>
